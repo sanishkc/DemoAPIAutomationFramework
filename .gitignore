@@ -1,0 +1,6 @@
+/test-output/
+/target/
+/logs/
+/.settings/
+/.classpath
+/.project
